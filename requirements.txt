@@ -14,7 +14,7 @@ PyYAML==6.0.3
 requests==2.34.2
 ruff==0.17.0
 scikit-learn==1.9.1
-scikit-posthocs==0.17.1
+scikit-posthocs==0.18.0
 scipy==1.17.1
 seaborn==0.13.2
 squarify==0.4.5
